@@ -1,1 +1,0 @@
-Add go-pad: left/right/center string padding
